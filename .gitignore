@@ -1,0 +1,17 @@
+/*
+
+!.gitignore
+
+!README.md
+
+!Data
+Data/*
+!Data/Vec.hs
+!Data/Trunc.hs
+!Data/ParEq.hs
+!Data/ParCyc.hs
+!Data/Stream.hs
+!Data/Taylor.hs
+
+!AGH.hs
+!Repl.hs
